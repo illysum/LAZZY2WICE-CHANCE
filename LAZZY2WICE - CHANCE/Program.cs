@@ -1,3 +1,9 @@
 ﻿using System;
 using System.Threading;
-class Program.cs
+class Program
+{
+    static void main()
+    {
+
+    }
+}
